@@ -1,5 +1,5 @@
 
-// Q-1 Renove Dublicate
+// Q-1 Remove Dublicate
 #include <stdio.h>
 
 int main() {
